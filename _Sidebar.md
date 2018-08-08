@@ -4,3 +4,5 @@
   * [Infusion of the Feather](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Infusion-of-the-Feather)
 * Items
   * [Debugging Tool](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Debugging-Tool)
+* Curses
+  * [Curse of Vampirism](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Curse-of-Vampirism)

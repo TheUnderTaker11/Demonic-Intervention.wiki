@@ -19,7 +19,8 @@ Positives
 * If I add levels then higher levels will come with a movement speed boost.
 
 Negatives
-* Finding yourself in the sun is an instant death sentence. Luckily a simple umbrella will suffice, but must be held in your main hand.
+* Finding yourself in the sun is an instant death sentence. Luckily a simple umbrella will suffice, but must be held in your main hand. After death to the sun there is a 30 second window where you are immune to it's rays and can try to find safety.
 * Extreme weakness to fire, and inability to gain fire/lava immunity.
 * Thirst for blood, extreme de-buffs when without it.
 * Some curses/Infusions won't be usable as a vampire.
+* In the same vain that you can not get sick or wither away, the regeneration effect will not work on you either.

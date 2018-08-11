@@ -12,7 +12,7 @@ Here are some attributes that come with this affliction.
   * Vampires - Fellow vampires' attacks will damage you normally
   * Garlic Sword - Being hit with a garlic sword will do 3 hearts of damage. (Normal damage, not unblockable or anything.)
   * Garlic - Players with garlic in their inventory will do a half heart of normal damage.
-  * Blessed Garlic Charm - Players wearing this bauble will do 50%
+  * Blessed Garlic Charm - Players wearing this bauble will do 50% damage to you
   * Fire - As a vampire you are weaker to fire than normal humans. You take more damage, and fire protection potions won't work. (Ideally no fire protection methods will work, but there are a LOT of mods.)
   * Sun - Instant death.
 * Increased damage - Imbued with the strength of the undead, you now do 50% more damage. This bonus stacks with things like Strength potions.   

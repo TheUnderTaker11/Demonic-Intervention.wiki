@@ -1,6 +1,7 @@
 # Demonic Intervention
 * [Home](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki)
 * Infusions
+  * [Infusion of the Vampire Hunter](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Infusion-of-the-Vampire-Hunter)
   * [Infusion of the Feather](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Infusion-of-the-Feather)
 * Items
   * [Debugging Tool](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Debugging-Tool)

@@ -32,6 +32,7 @@ Here are some attributes that come with this affliction.
 Alpha vampires are the strongest form a vampire can achieve. Their strengths are greater, but so are their weaknesses.
 
 -Perks
+* You will now become invisible to the naked eye when not wearing any armor or baubles.
 * Always able to tell if it is safe to go outside.
 * Can survive up to 8 seconds out in the sun.
 * Have 15 extra hearts.

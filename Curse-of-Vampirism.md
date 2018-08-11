@@ -7,7 +7,7 @@ Here are some attributes that come with this affliction.
 
 -Positives
 * Practically immortal - Normal physical attacks have no effect on you. Things that can hurt you are as follows:     
-  * Bosses - Any attacks from bosses will have a 66.66% damage reduction.
+  * Bosses - Any attacks from bosses will have a 50% damage reduction.
   * Vampire Hunter - Infused with magic, players with the vampire hunter infusion will damage you normally.
   * Vampires - Fellow vampires' attacks will damage you normally
   * Garlic Sword - Being hit with a garlic sword will do 3 hearts of damage. (Normal damage, not unblockable or anything.)

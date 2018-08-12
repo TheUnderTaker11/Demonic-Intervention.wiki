@@ -30,7 +30,7 @@ It comes with great power, but at a cost.
   * Able to get poisoned and withered. (Not that they can hurt/kill you, but they are annoying.)
 * Some curses/Infusions won't be usable as a vampire.
 * In the same vain that you can not get sick or wither away, the regeneration effect will not work on you either.
-* Having garlic in your inventory does 1/2 heart of unblockable damage a second.
+* Having garlic in your inventory does 1/2 heart of unblockable damage a second, and drains your blood pool.
 
 ### Alpha Vampires //TODO 
 Alpha vampires are the strongest form a vampire can achieve. Their strengths are greater, but so are their weaknesses.

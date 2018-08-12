@@ -1,5 +1,6 @@
 # Vampirism
 Vampirism is one of the oldest curses, some have it thrust upon them, and others choose to bear it.      
+
 Vampires must drink blood, and villagers or other players are the only real source for this. To drink, shift right click your victim, and blood will be sucked out of them and given to you. It is not possible to take blood from another vampire this way.     
 In the darkness (light level 5 or less) there is only a 5% chance the victim will notice. However attempting to do this in the light will alert them 70% of the time.    
 

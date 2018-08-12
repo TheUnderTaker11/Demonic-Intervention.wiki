@@ -25,6 +25,9 @@ It comes with great power, but at a cost.
 * Finding yourself in the sun is an instant death sentence. Luckily a simple umbrella will suffice, but must be held in your main hand. After death to the sun there is a 30 second window where you are immune to it's rays and can try to find safety.
 * Extreme weakness to fire, and inability to gain fire/lava immunity.
 * Thirst for blood, extreme de-buffs when without it.
+  * Only do 30% of your normal damage.
+  * Slowness, mining fatigue, and you lose night vision.
+  * Able to get poisoned and withered. (Not that they can hurt/kill you, but they are annoying.)
 * Some curses/Infusions won't be usable as a vampire.
 * In the same vain that you can not get sick or wither away, the regeneration effect will not work on you either.
 * Having garlic in your inventory does 1/2 heart of unblockable damage a second.

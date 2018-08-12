@@ -3,9 +3,11 @@
 * Infusions
   * [Infusion of the Vampire Hunter](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Infusion-of-the-Vampire-Hunter)
   * [Infusion of the Feather](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Infusion-of-the-Feather)
+* Curses
+  * [Curse of Vampirism](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Curse-of-Vampirism)
 * Items
   * [Blessed Garlic Charm](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Blessed-Garlic-Charm)
   * [Debugging Tool](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Debugging-Tool)
   * [Essence Collector](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Essence-Collector)
-* Curses
-  * [Curse of Vampirism](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Curse-of-Vampirism)
+* Tools
+  * [Garlic Sword](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Garlic-Sword)

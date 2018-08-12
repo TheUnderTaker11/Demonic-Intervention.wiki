@@ -6,5 +6,6 @@
 * Items
   * [Blessed Garlic Charm](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Blessed-Garlic-Charm)
   * [Debugging Tool](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Debugging-Tool)
+  * [Essence Collector](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Essence-Collector)
 * Curses
   * [Curse of Vampirism](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Curse-of-Vampirism)

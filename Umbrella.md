@@ -1,0 +1,2 @@
+# Umbrella 
+(**WARNING - The 8 second timer will STILL COUNT while you have the umbrella out, so you can't hold it for 20 seconds, put it away, and have another 8. After 8 seconds out in the sun, putting the umbrella away will be insta-death**)

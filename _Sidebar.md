@@ -9,5 +9,6 @@
   * [Blessed Garlic Charm](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Blessed-Garlic-Charm)
   * [Debugging Tool](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Debugging-Tool)
   * [Essence Collector](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Essence-Collector)
+  * [Umbrella](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Umbrella)
 * Tools
   * [Garlic Sword](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Garlic-Sword)

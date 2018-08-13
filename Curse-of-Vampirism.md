@@ -53,5 +53,5 @@ Alpha vampires are the strongest form a vampire can achieve. Their strengths are
 -Downsides
 * Fire now does 2x damage compared to normal vampires.
 * Umbrellas no longer work for longer than 20 seconds, because the trace rays that still hit you through and around it are enough to kill you.
-* Having no blood will now kill you over time.
+* Having no blood will now cause hunger damage to you. (You are starving afterall.)
 * Vampire hunters now do an extra 10% damage to you.

@@ -43,7 +43,7 @@ Alpha vampires are the strongest form a vampire can achieve. Their strengths are
 -Perks
 * You will now become invisible to the naked eye when not wearing any armor or baubles.
 * Always able to tell if it is safe to go outside.
-* Can survive up to 8 seconds out in the sun.
+* Can survive up to 8 seconds out in the sun. (But your blood is drained while out there.)
 * Have 15 extra hearts.
 * You are now even stronger, doing 75% more damage.
 * Double the max blood capacity of a normal vampire.

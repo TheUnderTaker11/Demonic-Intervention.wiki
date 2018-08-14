@@ -5,7 +5,7 @@ Although there is no way for a Vampire to tell which players are Vampire Hunters
 ## Becoming a Vampire Hunter
 Idk bro something about something with Garlic Charm or something?
 
--Perks
+### -Perks
 * You take 50% less damage from Vampires and Alphas.
 * Your honed instincts mean you are warned when a Vampire is nearby.
 * Due to the original Vampire Hunter's attempts to find Alphas go invisible, you can now see all invisible players.

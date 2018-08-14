@@ -41,7 +41,7 @@ It comes with great power, but at a cost.
 Alpha vampires are the strongest form a vampire can achieve. Their strengths are greater, but so are their weaknesses.
 
 -Perks
-* You will now become invisible to the naked eye when not wearing any armor or baubles, and not holding anything in either hand.
+* You will now become invisible to the naked eye when not wearing any armor or baubles, and not holding anything in either hand. When under Alpha invisibility there will be no chance villagers or players get hurt from you drinking them.
 * Always able to tell if it is safe to go outside.
 * Can survive up to 8 seconds out in the sun. (But your blood is drained while out there.)
 * Have 15 extra hearts.

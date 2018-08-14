@@ -1,6 +1,9 @@
-# Vampire Hunter    //TODO
+# Vampire Hunter
 Dedicating yourself to all things holy, you have become a vampire hunter. This comes with many perks, and the only downside is that you can not partake in the darker side of magic. (However some would consider this a rather large downside, considering the great power you can gain from dark magic.)    
 Although there is no way for a Vampire to tell which players are Vampire Hunters, the prospect one of you could be out there will always be something they must fear and plan for.
+
+## Becoming a Vampire Hunter
+Idk bro something about something with Garlic Charm or something?
 
 -Perks
 * You take 50% less damage from Vampires and Alphas.

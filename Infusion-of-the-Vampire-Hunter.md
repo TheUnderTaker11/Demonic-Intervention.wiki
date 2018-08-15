@@ -8,7 +8,7 @@ Idk bro something about something with Garlic Charm or something?
 ### -Perks
 * You take 50% less damage from Vampires and Alphas.
 * Your honed instincts mean you are warned when a Vampire is nearby.
-* Due to the original Vampire Hunter's attempts to find Alphas go invisible, you can now see all invisible players.
+* Due to the original Vampire Hunter's attempts to find Alphas go invisible, you can now see all invisible players. //TODO
 * Garlic sword does 6x damage (18 hearts) and self repairs when wielded by a Vampire Hunter. However this is just normal damage, so it won't bypass any armor or protection the Vampire has.
 
 ### -Downsides

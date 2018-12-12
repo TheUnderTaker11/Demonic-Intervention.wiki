@@ -3,8 +3,8 @@ Vampirism is one of the oldest curses, some have it thrust upon them, and others
 
 Vampires must drink blood, and villagers or other players are the only real source for this. To drink, shift right click your victim, and blood will be sucked out of them and given to you. It is not possible to take blood from another vampire this way.     
 In the darkness (light level 5 or less) there is only a 5% chance the victim will notice. However attempting to do this in the light will alert them 70% of the time.    
-[Umbrellas](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Umbrella) can be used to protect yourself from sunlight.
-**Make sure you have a steady supply, because every twenty minutes you lose about half of a drinks worth of blood!**
+[Umbrellas](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Umbrella) can be used to protect yourself from sunlight.      
+**Make sure you have a steady supply of blood, because every twenty minutes you lose about half of a drink worth of blood!**
 
 ## Becoming a Vampire
 Tbh idk yet lol XD owo whats this xdxdxd

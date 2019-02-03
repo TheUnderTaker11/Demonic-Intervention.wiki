@@ -7,7 +7,7 @@ In the darkness (light level 5 or less) there is only a 5% chance the victim wil
 **Make sure you have a steady supply of blood, because every twenty minutes you lose about half of a drink worth of blood!**
 
 ## Becoming a Vampire
-Tbh idk yet lol XD owo whats this xdxdxd
+A book can be crafted, detailing the experince of another who became a vampire.
 
 ## Perks and Abilities
 It comes with great power, but at a cost.

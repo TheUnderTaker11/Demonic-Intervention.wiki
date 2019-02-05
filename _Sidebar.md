@@ -2,7 +2,7 @@
 * [Home](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki)
 * Infusions
   * [Infusion of the Vampire Hunter](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Infusion-of-the-Vampire-Hunter)
-  * [Infusion of the Feather](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Infusion-of-the-Feather)
+  * [Infusion of the Feather (WIP)](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Infusion-of-the-Feather)
 * Curses
   * [Curse of Vampirism](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Curse-of-Vampirism)
 * [Ritual Crafting](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Ritual-Crafting)

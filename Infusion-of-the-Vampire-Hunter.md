@@ -3,7 +3,7 @@ Dedicating yourself to all things holy, you have become a vampire hunter. This c
 Although there is no way for a Vampire to tell which players are Vampire Hunters, the prospect one of you could be out there will always be something they must fear and plan for.
 
 ## Becoming a Vampire Hunter
-Idk bro something about something with Garlic Charm or something?
+First extract 2 Pure Essence from yourself, then you must still have at least 300 Karma remaining. Place the 2 pure essence's, along with a garlic sword and garlic charm on the outsides of a Good Tier 1 Ritual setup, then place your own essence in the middle. Soon after you will become an official vampire hunter.
 
 ### -Perks
 * You take 50% less damage from Vampires and Alphas.

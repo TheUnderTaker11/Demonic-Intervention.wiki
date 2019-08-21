@@ -1,7 +1,7 @@
 # Demonic Intervention
 * [Home](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki)
 * [Karma System](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Karma-System)
-* Infusions (Have not finished infusion mechanic, so none of these will be attainable until I do.)
+* Infusions
   * [Infusion of the Vampire Hunter](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Infusion-of-the-Vampire-Hunter)
   * [Infusion of the Feather](https://github.com/TheUnderTaker11/Demonic-Intervention/wiki/Infusion-of-the-Feather)
 * Curses

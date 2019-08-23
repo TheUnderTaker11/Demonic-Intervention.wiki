@@ -1,3 +1,4 @@
+## First off, PLEASE suggest stuff you think should count towards good or bad Karma! I might not add them ALL, but no idea is a bad idea.
 # Karma System
 Karma is simple, doing good things give you good karma, doing bad things gives you bad karma. Negative Karma levels are needed for evil stuff, positive for good stuff.           
 

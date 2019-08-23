@@ -1,1 +1,1 @@
-Welcome to the Demonic Intervention wiki, as of now no file has been released yet, but I will keep the wiki updated to keep track of things I've finished.
+Welcome to the Demonic Intervention wiki, it is fairly safe to assume everything in this wiki has already been added! So take a look around. In the current state of my mod this wiki is required to know what to do at all.

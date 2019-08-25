@@ -8,10 +8,10 @@ Recipes are pretty simple, put stuff in the stuff and boom. Pictures are pretty 
 # Tier 1 Good
 ![Good ritual tier 1](https://imgur.com/Om54Nqt.jpg)
 
-# Tier 2 Evil
+# Tier 2 Evil (v0.3+)
 ![Evil ritual tier 2](https://imgur.com/yvsiqAO.jpg)
 ![Evil ritual tier 2](https://imgur.com/2WrpwJ5.jpg)
 
-# Tier 2 Good
+# Tier 2 Good (v0.3+)
 ![Good ritual tier 2](https://imgur.com/tQUC5ka.jpg)
 ![Good ritual tier 2](https://imgur.com/Ku4YLiT.jpg)

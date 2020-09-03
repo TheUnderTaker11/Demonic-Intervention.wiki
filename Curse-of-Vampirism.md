@@ -42,8 +42,8 @@ It comes with great power, but at a cost.
 Alpha vampires are the strongest form a vampire can achieve. Their strengths are greater, but so are their weaknesses.
 
 -Perks
-* You will now become invisible to the naked eye when not wearing any armor or baubles, and not holding anything in either hand. When under Alpha invisibility there will be no chance villagers or players get hurt from you drinking them.
-* Always able to tell if it is safe to go outside.
+* You will now become invisible to the naked eye when not wearing any armor, and not holding anything in either hand. When under Alpha invisibility there will be no chance villagers or players get hurt from you drinking them.
+* Always able to tell if it is safe to go outside, shown to you next to your blood bar.
 * Can survive up to 8 seconds out in the sun. (But your blood is drained while out there.)
 * Have 15 extra hearts.
 * You are now even stronger, doing 75% more damage.
@@ -53,6 +53,6 @@ Alpha vampires are the strongest form a vampire can achieve. Their strengths are
 
 -Downsides
 * Fire now does 2x damage compared to normal vampires.
-* Umbrellas no longer work for longer than 20 seconds, because the trace rays that still hit you through and around it are enough to kill you. (**WARNING - The 8 second timer will STILL COUNT while you have the umbrella out, so you can't hold it for 20 seconds, put it away, and have another 8. After 8 seconds out in the sun, putting the umbrella away will be insta-death**)
+* Umbrellas no longer work for longer than 60 seconds, because the trace rays that still hit you through and around it are enough to kill you. (**WARNING - The 8 second timer will STILL COUNT while you have the umbrella out, so you can't hold it for 20 seconds, put it away, and have another 8. After 8 seconds out in the sun, putting the umbrella away will be insta-death**)
 * Having no blood will now cause hunger damage to you. (You are starving afterall.)
 * Vampire hunters now do an extra 30% damage to you.
